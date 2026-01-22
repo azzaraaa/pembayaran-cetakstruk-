@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEKIN UNIVERSITY PAYMENT</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>TEKIN UNIVERSITY PAYMENT</h1>
+        <form id="paymentForm">
+            <div class="form-group">
+                <label for="namaTagihan">Nama Tagihan</label>
+                <select id="namaTagihan" required>
+                    <option value="" disabled selected>Pilih Tagihan</option>
+                    <option value="uang_bangunan">Uang Bangunan</option>
+                    <option value="ukt">UKT</option>
+                    <option value="ujian_praktek">Ujian Praktek</option>
+                    <option value="uts">UTS</option>
+                    <option value="uas">UAS</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="jumlahTagihan">Jumlah Tagihan (Rp)</label>
+                <input type="text" id="jumlahTagihan" readonly>
+            </div>
+            <div class="form-group">
+                <label for="tanggalBayar">Tanggal Bayar</label>
+                <input type="date" id="tanggalBayar" required>
+            </div>
+            <div class="form-group">
+                <label for="metodeBayar">Bayar Menggunakan</label>
+                <select id="metodeBayar" required>
+                    <option value="bank">Bank Transfer</option>
+                    <option value="dana">DANA</option>
+                    <option value="qris">QRIS</option>
+                    <option value="shopeepay">ShopeePay</option>
+                </select>
+            </div>
+            <button type="submit">Bayar Sekarang</button>
+        </form>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
